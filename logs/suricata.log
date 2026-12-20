@@ -1,0 +1,11 @@
+timestamp,src_ip,dest_ip,event_type,severity,dns_query,signature
+2026-12-20 10:00:00,192.168.1.10,8.8.8.8,dns,low,example.com,
+2026-12-20 10:00:01,192.168.1.10,8.8.8.8,dns,low,example.com,
+2026-12-20 10:00:02,192.168.1.10,8.8.8.8,dns,low,example.com,
+2026-12-20 10:00:03,10.0.0.5,1.2.3.4,alert,high,,ET MALWARE
+2026-12-20 10:00:04,10.0.0.5,1.2.3.4,alert,high,,ET MALWARE
+2026-12-20 10:00:05,172.16.0.2,9.9.9.9,dns,medium,suspicious.domain,
+2026-12-20 10:00:06,172.16.0.2,9.9.9.9,dns,medium,suspicious.domain,
+2026-12-20 10:00:07,192.168.1.20,4.4.4.4,alert,critical,,ET EXPLOIT
+2026-12-20 10:00:08,192.168.1.20,4.4.4.4,alert,critical,,ET EXPLOIT
+2026-12-20 10:00:09,192.168.1.20,4.4.4.4,alert,critical,,ET EXPLOIT
