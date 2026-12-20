@@ -1,0 +1,17 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Результаты запуска
+output/
+app.log
+
+# IDE
+.idea/
+.vscode/
